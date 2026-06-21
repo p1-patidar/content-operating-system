@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "pcos-e9aa9"
+  },
+  "targets": {
+    "pcos-e9aa9": {
+      "hosting": {
+        "content-os-app": [
+          "content-os-app"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

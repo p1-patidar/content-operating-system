@@ -1,0 +1,42 @@
+Create an Instagram Carousel Cover (Slide 1) optimized for high engagement and "swipe" probability.
+
+Canvas Size: 1080 × 1350 pixels (4:5 Portrait)
+
+⸻
+
+Visual Style
+- Aesthetic: Clean, Editorial, Minimalist, or "Pinterest-worthy".
+- Layout: Asymmetrical or Centered.
+- Color Palette: Soft pastels, earthy tones, or high-contrast B&W with one accent color.
+- Texture: Grain, paper texture, or soft gradient overlays are encouraged.
+
+⸻
+
+Subject Integration
+- Main Element: A high-quality photo of the creator (if personal brand) OR a central visual metaphor (if educational).
+- Cutout Style: If using a cutout, ensure edges are clean. If using a full photo, ensure the crop is flattering.
+- Integration: The subject should interact with the text (e.g., looking at it, or pointing to it).
+
+⸻
+
+Typography & Text
+- Headline: Big, Bold, and easy to read. Sans-serif fonts (like Inter, Helvetica, or custom bold display fonts).
+- Hook: The title must trigger curiosity or promise value (e.g., "Stop doing this", "The Secret to...", "5 Steps").
+- Hierachy:
+    1. Hook/Title (Largest)
+    2. Subtitle/Context (Medium)
+    3. Swipe Indicator (Small, e.g., "Swipe ->" or arrow icon)
+
+⸻
+
+Negative Constraints (What to Avoid)
+- Clutter: No messy backgrounds or too many elements.
+- Tiny Text: Everything must be readable on a 5-inch screen.
+- Generic Stock Photos: Avoid "corporate handshake" style images.
+- Low Contrast: Ensure text stands out against the background.
+
+⸻
+
+Goal
+- The image must stop the scroll and compel the user to swipe left to see the next slide.
+- It should feel like a "Saved" quality post (educational/inspirational).

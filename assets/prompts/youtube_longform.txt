@@ -1,0 +1,5 @@
+[Visual Prompt for Midjourney/Imagen]
+Subject: Close-up of person with exaggerated expression (Shock/Joy/Focus) or clear central object.
+Background: High contrast, blurred depth of field, vibrant colors (Cyan/Orange or Red/Black).
+Text Overlay: "Short clean text" placement on left/right.
+Style: 4k, hyper-realistic, cinematic lighting, MrBeast/Veritasium style thumbnail.

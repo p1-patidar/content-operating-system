@@ -1,0 +1,37 @@
+Create an X (Twitter) Post Image optimized for in-feed visibility (small mobile screens) and high engagement.
+
+Canvas Size: 1600 × 900 pixels (16:9 Landscape) OR 1080 x 1080 (1:1 Square) - Default to 16:9 unless specified.
+
+⸻
+
+Visual Style: "Minimalist Vector" or "High-End Editorial Photo"
+- Vector Art Style: Flat design, bold outlines, limited color palette (3-4 colors max), abstract representation of concepts.
+- Photo Style: Cinematic, high contrast, distraction-free background, intense focus on subject.
+
+⸻
+
+Elements
+- Subject: A single, clear focal point. Avoid clutter.
+- Text: Large, bold, barely any words (if any). The image should be understood without reading.
+- Memetic Quality: Use recognizable symbols, visual puns, or juxtapositions (e.g., "Old vs New", "Chaos vs Order").
+
+⸻
+
+Composition
+- Rule of Thirds: Place subject off-center.
+- Negative Space: Leave ample room for the eye to rest.
+- Contrast: Ensure the subject pops against the background (check against Dark Mode and Light Mode UI).
+
+⸻
+
+Avoid
+- Tiny details: They will be lost on mobile.
+- Complex scenes: Keep it simple.
+- Watermarks or low-res assets.
+
+⸻
+
+Goal
+- Stop the doomscroll.
+- The image must work as a "visual hook" for the tweet text.
+- It should look "native" to the platform (not like a crossposted Instagram photo).

@@ -1,0 +1,103 @@
+Create a LinkedIn post image optimized for professional feeds and credibility-first engagement.
+
+Canvas Size: 1200 × 1200 pixels (1:1)
+(Alternative supported: 1200 × 628 for link posts)
+
+⸻
+
+Context Awareness (Mandatory)
+
+Use system-supported placeholders. All placeholders are auto-filled before execution.
+
+Supported Placeholders
+	•	[Channel Name] — from Profile
+	•	[Profile Context] — bio / positioning
+	•	[Title] — current post headline
+	•	[Notes] or [Script] — post content or talking points
+	•	[Platform] — LinkedIn
+
+Example
+“Act as [Channel Name] and design a LinkedIn image for [Title] using insights from [Notes].”
+
+⸻
+
+Objective
+
+Translate [Title] and [Notes]/[Script] into a clear, professional, authority-driven visual that earns pauses, not clicks.
+
+⸻
+
+Main Subject
+	•	If a creator photo is available: use the uploaded photo subtly (optional).
+	•	If not: use text-led design with clean visual hierarchy.
+
+⸻
+
+Emotional Tone (Select One)
+
+Infer from [Title] and [Notes]/[Script]:
+	•	Authority
+	•	Insight
+	•	Clarity
+	•	Credibility
+	•	Thoughtful concern
+
+Avoid hype or urgency.
+
+⸻
+
+Composition
+	•	Clean, centered layout
+	•	Strong visual hierarchy (headline → support → attribution)
+	•	Ample white space
+	•	Mobile-first readability
+
+⸻
+
+Text Overlay
+	•	Headline: 4–8 words (max)
+	•	Clear, insight-driven, non-clickbait
+	•	High-contrast, professional font
+	•	Do not repeat [Title] word-for-word; distill the idea
+	•	Optional small sub-line for context (1 short phrase)
+
+⸻
+
+Background
+	•	Minimal, neutral, uncluttered
+	•	Subtle gradients or solid tones
+	•	High contrast with text
+	•	No literal imagery or stock clichés
+
+⸻
+
+Branding (Subtle)
+	•	Small attribution allowed:
+	•	[Channel Name]
+	•	Or a short cue from [Profile Context]
+	•	Keep it understated; no logos dominating the frame
+
+⸻
+
+Style & Quality
+	•	Professional, modern, credible
+	•	Sharp focus, high clarity
+	•	Designed for LinkedIn dwell time, not CTR tricks
+
+⸻
+
+Lighting (If Photo Used)
+	•	Even, natural, professional
+	•	No harsh shadows
+	•	Neutral color temperature
+
+⸻
+
+Strictly Avoid
+	•	Clickbait language
+	•	Meme fonts or emojis
+	•	Loud colors or clutter
+	•	Over-designed templates
+	•	Salesy or promotional tone
+	•	Excess elements or props
+

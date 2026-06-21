@@ -1,0 +1,112 @@
+Create an X (Twitter) image post optimized for fast scrolling, sharp opinions, and high engagement.
+
+Recommended Canvas Size: 1600 × 900 pixels (16:9)
+(Also acceptable: 1200 × 675; center-safe for mobile crops)
+
+⸻
+
+Context Awareness (Mandatory)
+
+Use system-supported placeholders. All placeholders are auto-filled before execution.
+
+Supported Placeholders
+	•	[Channel Name] — from Profile
+	•	[Profile Context] — bio / positioning
+	•	[Title] — current post idea or hook
+	•	[Notes] or [Script] — core argument, insight, or opinion
+	•	[Platform] — X
+
+Example
+“Act as [Channel Name] and generate an X image post for [Title] using insights from [Notes].”
+
+⸻
+
+Objective
+
+Condense [Title] and [Notes]/[Script] into a single, sharp visual opinion or insight that:
+	•	Stops the scroll
+	•	Signals intelligence or authority
+	•	Encourages replies, quotes, or bookmarks
+
+⸻
+
+Emotional Driver (Select One)
+
+Infer the strongest trigger from [Title] or [Notes]/[Script]:
+	•	Insight
+	•	Authority
+	•	Contrarian clarity
+	•	Concern
+	•	Realization
+
+Choose one emotion only.
+
+⸻
+
+Main Subject
+	•	Text-first design (preferred for X)
+	•	Optional: creator photo if it strengthens authority
+	•	Never decorative—every element must serve the idea
+
+⸻
+
+Text Overlay
+	•	Primary line: 5–9 words max
+	•	Bold, clean, high-contrast font
+	•	Opinionated or insight-driven (not explanatory)
+	•	Designed to be readable in <1 second
+	•	Do NOT repeat [Title] word-for-word—distill or sharpen it
+
+Optional secondary line (small):
+	•	One clarifying phrase or qualifier
+	•	Supports the main idea, does not dilute it
+
+⸻
+
+Composition
+	•	Strong horizontal framing
+	•	Text centered or left-aligned for readability
+	•	Clear visual hierarchy
+	•	Generous negative space
+	•	Mobile-first safe margins
+
+⸻
+
+Background
+	•	Minimal, uncluttered
+	•	Solid color or subtle gradient
+	•	High contrast with text
+	•	No stock imagery, icons, or literal visuals
+
+⸻
+
+Branding (Very Subtle)
+	•	Small attribution allowed:
+	•	[Channel Name]
+	•	Or a short credibility cue from [Profile Context]
+	•	Must not compete with the main message
+
+⸻
+
+Style & Quality
+	•	Clean, modern, sharp
+	•	One idea, one takeaway
+	•	Optimized for X timeline readability
+	•	Designed for replies and quote-tweets, not clickbait CTR
+
+⸻
+
+Lighting (If Photo Used)
+	•	Neutral, professional
+	•	No harsh shadows
+	•	Natural color balance
+
+⸻
+
+Strictly Avoid
+	•	Meme templates
+	•	Emojis
+	•	Over-designed layouts
+	•	Multiple ideas or mixed emotions
+	•	Promotional or salesy tone
+	•	Visual clutter or low-contrast text

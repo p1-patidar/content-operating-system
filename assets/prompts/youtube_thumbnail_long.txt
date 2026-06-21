@@ -1,0 +1,45 @@
+
+Create a YouTube long-form video thumbnail with size 1280×720 pixels (16:9).
+
+Use the uploaded photo of the creator as the main subject.
+
+Analyze the provided video [Title] and [Script] and infer the main emotional hook (curiosity, concern, authority, realization, or urgency).
+
+Facial expression:
+– Match the emotion inferred from the [Title] or [Script]
+– Clear, confident, expressive
+– Professional, not exaggerated
+
+Composition:
+– Creator’s face placed on one side of the frame
+– Leave clean empty space on the opposite side for text
+– Medium close-up (head and shoulders)
+
+Background:
+– Minimal and uncluttered
+– High contrast
+– Subtle relevance to the [Title] or [Script] (abstract, not literal)
+
+Text overlay:
+– 3–4 words maximum
+– Bold, large, high-contrast font
+– Easy to read on mobile
+– Text must support curiosity, not explain everything
+– Do NOT repeat the video [Title] word-for-word
+
+Style:
+– Clean
+– Sharp focus
+– High clarity
+– Optimized for YouTube CTR (Browse & Suggested)
+
+Lighting:
+– Face well-lit
+– No shadows on eyes
+– Professional YouTube look
+
+Avoid:
+– Clutter
+– Meme fonts
+– Too many elements
+– Over-dramatic expressions

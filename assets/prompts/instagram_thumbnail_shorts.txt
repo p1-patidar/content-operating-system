@@ -1,0 +1,91 @@
+Create an Instagram Reels thumbnail / cover optimized for vertical fast-scroll consumption.
+
+Canvas Size: 1080 × 1920 pixels (9:16)
+(Safe zone focus: center 80% for UI overlays)
+
+⸻
+
+Main Subject
+	•	Use the uploaded photo of the creator as the primary subject.
+
+⸻
+
+Context Awareness
+	•	Analyze the provided [Title] and [Script].
+	•	Infer the strongest emotional trigger for Instagram scrolling:
+	•	Shock
+	•	Curiosity
+	•	Realization
+	•	Urgency
+	•	Concern
+	•	Authority
+
+Select one dominant emotion only.
+
+⸻
+
+Facial Expression
+	•	Strong, eye-catching, and scroll-stopping
+	•	Must clearly reflect the inferred emotion from [Title] or [Script]
+	•	Confident, expressive, and professional
+	•	Controlled intensity (not exaggerated or meme-like)
+
+⸻
+
+Composition
+	•	Creator’s face placed in the center or upper-middle third
+	•	Vertical-first framing
+	•	Leave clean negative space (top or bottom) for text
+	•	Tight to medium close-up (face or head & shoulders) for maximum impact
+	•	Ensure face remains fully visible after Instagram UI overlays
+
+⸻
+
+Background
+	•	Minimal and distraction-free
+	•	High contrast with the subject
+	•	Abstract, symbolic relevance to [Title] or [Script]
+	•	No literal objects, scenes, or busy textures
+	•	Strictly mobile-first
+
+⸻
+
+Text Overlay
+	•	Positioned top or center
+	•	Raw, punchy, emotionally driven
+	•	2–3 words preferred (maximum 4)
+	•	Extra-bold, large, high-contrast font
+	•	Instantly readable in under 0.5 seconds
+	•	Designed to interrupt scrolling
+	•	Triggers curiosity or emotion without explaining the full idea
+	•	Do NOT repeat the video [Title] word-for-word
+
+⸻
+
+Style & Quality
+	•	Scroll-stopping, high-impact
+	•	One idea, one emotion
+	•	Clean, modern, sharp focus
+	•	High clarity and contrast
+	•	Optimized specifically for Instagram Reels CTR
+
+⸻
+
+Lighting
+	•	Bright, even lighting on the face
+	•	No shadows on eyes
+	•	Sharp details, zero blur or noise
+	•	Professional creator / studio look
+
+⸻
+
+Strictly Avoid
+	•	Small or thin text
+	•	Complex or noisy backgrounds
+	•	Multiple messages or mixed emotions
+	•	Clickbait clutter
+	•	Meme or novelty fonts
+	•	Excess props or visual elements
+	•	Landscape-style spacing
+	•	Over-dramatic or fake expressions
+

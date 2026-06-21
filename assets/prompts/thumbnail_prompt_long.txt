@@ -1,0 +1,4 @@
+Generate a text-to-image prompt for a Horizontal (16:9) thumbnail.
+- Cinematic composition (Rule of Thirds).
+- Space for text overlays.
+- Detailed background elements.

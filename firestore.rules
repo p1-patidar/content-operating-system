@@ -1,0 +1,38 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // --- AUTHENTICATION HELPERS ---
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+    
+    // --- DEVELOPMENT BYPASS (Expires March 1, 2026) ---
+    // Allows access for local testing without full Auth flow yet.
+    function isDevMode() {
+       return request.time < timestamp.date(2026, 3, 1);
+    }
+
+    // Default: Deny everything
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- USER DATA ---
+    // All data is nested under 'users/{userId}' for strict partition
+    match /users/{userId} {
+      
+      // Allow user to read/write their own root doc (if we use it)
+      allow read, write: if isOwner(userId) || isDevMode();
+      
+      // Recursive match for all subcollections (content, accounts, settings)
+      match /{document=**} {
+         allow read, write: if isOwner(userId) || isDevMode();
+      }
+    }
+  }
+}

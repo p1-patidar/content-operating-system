@@ -1,0 +1,4 @@
+Generate a text-to-image prompt for an Instagram Cover.
+- Format: 4:5 Vertical.
+- Vibe: Aesthetic, "Pinterest-worthy", or bold typography heavy.
+- Focus: High stopping power.

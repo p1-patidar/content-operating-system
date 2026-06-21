@@ -1,0 +1,65 @@
+Create a YouTube Shorts thumbnail with size 1080×1920 pixels (9:16).
+
+Use the uploaded photo of the creator as the main subject.
+
+Analyze the provided video [Title] and [Script] and infer the strongest emotional trigger for fast scrolling (shock, curiosity, realization, urgency, Concern, Authority).
+
+Facial expression:
+– Strong and eye-catching
+– Match the emotion inferred from the [Title] or [Script]
+– Clear, confident, expressive
+– Professional, not exaggerated
+
+Composition:
+– Creator’s face positioned in the upper or middle third of the frame
+– Strong vertical framing
+– Leave clean negative space (top or bottom) for text
+– Tight to medium close-up (face or head & shoulders) for mobile impact
+
+
+Background:
+– Minimal and uncluttered
+– High contrast with the subject
+– Subtle, abstract relevance to [Title] or [Script]
+– No literal objects or busy scenes
+– Mobile-first
+
+
+Text overlay:
+– Positioned top or center
+– Raw, punchy, emotionally driven
+
+– 2–3 words preferred (maximum 4)
+– Very bold, large, high-contrast font
+– Instantly readable on mobile
+– Designed to stop the scroll
+– Creates curiosity, does not explain the full idea
+– Do NOT repeat the video [Title] verbatim
+
+Style:
+– Scroll-stopping
+– High impact
+– Shorts-optimized
+– One idea, one emotion
+– Clean, modern, sharp focus
+– High clarity and contrast
+– Optimized for YouTube Shorts feed CTR
+
+Lighting:
+– Sharp details
+– No noise or blur
+– Face evenly and brightly lit
+– No shadows on eyes
+– Professional creator-style lighting
+
+Avoid:
+– Small text
+– Complex background
+– Multiple ideas
+– Clickbait clutter
+– Visual clutter
+– Meme or novelty fonts
+– Excess elements or props
+– Landscape-style spacing
+– Over-dramatic or clickbait expressions
+

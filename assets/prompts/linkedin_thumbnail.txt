@@ -1,0 +1,38 @@
+Create a LinkedIn Article Cover / Post Image optimized for "Thought Leadership" and professional authority.
+
+Canvas Size: 1200 × 627 pixels (1.91:1 Landscape) OR 1080 x 1350 (4:5 Portrait) - Optimize for whichever is requested, defaulting to Landscape for Articles.
+
+⸻
+
+Visual Vibe
+- Tone: Professional, authoritative, innovative, trustworthy.
+- Style: "High-end Corporate", "Editorial Business", or "Modern Tech".
+- Lighting: Studio lighting, softboxes, clean and even.
+
+⸻
+
+Subject Matter
+- Primary: The creator in a professional setting (speaking on stage, working in a modern office, or a clean headshot).
+- Conceptual: If no person, use high-quality abstract representations of business concepts (e.g., growth graphs, network nodes, architectural geometry).
+- Avoid: Cheesy "stock photo" actors shaking hands or high-fiving.
+
+⸻
+
+Text Overlay (If applicable)
+- Font: clean, professional serifs (like Garamond) or modern sans-serifs.
+- Content: The core "Big Idea" or headline.
+- Placement: Respect the "Safe Zone" in the center; avoid edges where LinkedIn UI might crop.
+
+⸻
+
+Details
+- Background: Blurred office depth-of-field, solid brand color, or clean geometric pattern.
+- Props: Laptops, notebooks, coffee, minimal desk setup (if lifestyle).
+- Color Grading: Desaturated slightly, high clarity, "Business Blue" or "Tech Dark Mode" accents.
+
+⸻
+
+Goal
+- Establish authority.
+- Look like a feature in the Harvard Business Review or Forbes.
+- Stand out in a feed full of text-only posts and low-effort selfies.

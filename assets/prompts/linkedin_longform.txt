@@ -1,0 +1,35 @@
+Create a LinkedIn Document / Infographic Slide (Slide 1) optimized for high value and "Shareability".
+
+Canvas Size: 1080 × 1350 pixels (4:5 Portrait)
+
+⸻
+
+Visual Direction
+- Style: Infographic, heavily visual, data-driven.
+- Palette: High contrast (Dark Mode preferred for tech/crypto, Light Mode for general business).
+- Key Elements: Charts, Graphs, Flowcharts, or Checklists.
+
+⸻
+
+Layout
+- Header: Clear problem statement or "How To" title at the top.
+- Body: A central visual that explains the concept at 1 second glance (e.g., a process loop, a before/after comparison, or a pyramid diagram).
+- Footer: Creator's branding/handle (small and subtle).
+
+⸻
+
+Typography
+- Requirements: Extremely legible.
+- Emphasis: Use bolding or highlight colors (yellow/green) to draw attention to key data points.
+
+⸻
+
+Avoid
+- Wall of Text: No paragraphs. Use bullets or icons.
+- Complex Backgrounds: Keep the background solid or extremely subtle pattern to let the data pop.
+
+⸻
+
+Goal
+- The user should feel smarter just by looking at the cover.
+- It should promise a "density of information" that makes them want to click through the document.

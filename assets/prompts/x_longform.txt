@@ -1,0 +1,4 @@
+[Visual Prompt for 16:9 Header]
+Style: Data visualization, chart, or clean minimal illustration.
+Content: Represents the core insight of the tweet.
+Vibe: Smart, trustworthy, clean.

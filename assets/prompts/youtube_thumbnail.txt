@@ -1,0 +1,46 @@
+Create a High-CTR YouTube Video Thumbnail optimized for maximum click-through rate.
+
+Canvas Size: 1280 × 720 pixels (16:9 Landscape)
+
+⸻
+
+Style: "YouTube High-Stakes" / "MrBeast" / "Veritasium"
+- Saturation: Boosted slightly (vibrant reds, blues, yellows).
+- Contrast: High dynamic range. Deep blacks, bright highlights.
+- Lighting: Rim lighting (halo effect) on subject to separate them from background. "Spicy" lighting (colored gels).
+
+⸻
+
+Subject
+- Face: Close-up or Medium Shot. 
+- Expression: Exaggerated emotion matched to video topic (Shock, Joy, intense Focus, Anger, Confusion).
+- Eyes: Must be visible, sharp, and looking at the camera or the secondary subject. "Eye contact increases CTR."
+
+⸻
+
+Composition
+- Rule of Thirds: Subject on Right/Left third. Text/Object on opposite third.
+- Depth: Clear foreground (subject), midground (action/object), background (context). Use blur for background to focus attention.
+- Action: Show the "climax" or "result" of the video, or a "before/after" split.
+
+⸻
+
+Text Overlay
+- Font: Massive, Bold, Sans-Serif (e.g., IMPACT, KOMIKA, MONTSERRAT BLACK).
+- Content: 2-4 words MAX. "THE TRUTH", "I FAILED", "100 VS 1".
+- Effects: Drop shadow, stroke (outline), or 3D extrusion to ensure readability against any background. 
+- Color: White, Yellow, or Red (high visibility).
+
+⸻
+
+Background
+- Relevant to topic but simplified.
+- If gaming: High quality screenshot/render.
+- If vlog: Blurred location shot.
+- Avoid: Clutter, small text, boring flat colors (unless intentional brand style).
+
+⸻
+
+Goal
+- The viewer must feel an immediate "curiosity gap" that can only be satisfied by clicking.
+- It must stand out against a white (YouTube Light Mode) and dark (YouTube Dark Mode) background.

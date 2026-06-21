@@ -1,0 +1,4 @@
+Generate a text-to-image prompt for a Vertical (9:16) thumbnail.
+- Mobile-first composition.
+- Center weighted subject.
+- Bold visual hooks.

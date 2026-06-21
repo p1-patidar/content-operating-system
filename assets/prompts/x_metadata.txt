@@ -1,0 +1,4 @@
+Write a viral Tweet or Thread hook (under 280 chars).
+- Style: Punchy, contrarian, or data-backed.
+- Formatting: Use simple spacing.
+- Hashtags: Max 2 relevant tags.

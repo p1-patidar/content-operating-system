@@ -1,0 +1,5 @@
+Generate 5 catchy, high-CTR titles for this content.
+- Mix of emotional hooks, curiosity gaps, and clear value propositions.
+- Keep them under 60 characters if possible.
+- Avoid clickbait that doesn't deliver.
+- Format: Just the titles, one per line.
